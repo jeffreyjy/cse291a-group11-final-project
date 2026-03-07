@@ -1,5 +1,3 @@
-# cse291-group11-final-project
-
 Medical Imaging GAN with Federated Learning
 
 # Setup
